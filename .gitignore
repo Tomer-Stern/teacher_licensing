@@ -1,0 +1,10 @@
+# Downloaded by code/00_download_ipeds.py (311 MB; verified against data/raw/ipeds_md5.json)
+data/raw/ipeds/
+# Rebuilt by the pipeline
+data/intermediate/
+data/analysis/
+__pycache__/
+.venv/
+.DS_Store
+# Kraft & Lyon (2024) license counts, shared privately; request from the authors
+data/raw/licenses/
